@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prototipo académico para el control de rescate y adopción animal.">
+    <title>Huellas de Esperanza | Inicio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+        <div class="header-inner">
+        <div class="brand">
+        <h1>Huellas de Esperanza</h1>
+        <p>Sistema de Control de Rescate y Adopción Animal</p>
+        </div>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html" aria-current="page">Inicio</a></li>
+                <li><a href="reportar.html">Reportar un caso</a></li>
+                <li><a href="rescates.html">Consultar rescates</a></li>
+            </ul>
+        </nav>
+        </div>
+    </header>
+
+    <main id="contenido" class="page-layout dashboard-layout">
+        <section class="hero" aria-labelledby="bienvenida">
+            <p class="eyebrow">Panel de control · Actividad 6</p>
+            <h2 id="bienvenida">Bienvenidos</h2>
+            <p>
+                Este prototipo permite organizar la información básica de los casos
+                de animales que necesitan ayuda. Su propósito académico es mostrar
+                cómo se integran componentes reutilizables y un diseño adaptable con HTML5 y CSS3.
+            </p>
+        </section>
+
+        <!-- Resumen de los tres registros de demostración. -->
+        <section class="summary-panel" aria-labelledby="resumen">
+            <h2 id="resumen">Resumen de rescates</h2>
+            <div class="stats-grid">
+                <article class="card stat"><strong>3</strong><span>Total de casos</span></article>
+                <article class="card stat"><strong>1</strong><span>Urgencia alta</span><span class="badge badge-high">Pendiente</span></article>
+                <article class="card stat"><strong>1</strong><span>En evaluación</span><span class="badge badge-medium">Media</span></article>
+                <article class="card stat"><strong>1</strong><span>Atendido</span><span class="badge badge-low">Baja</span></article>
+            </div>
+            <p class="muted">Indicadores de los registros de ejemplo, no datos en tiempo real.</p>
+        </section>
+        <section class="functions-panel" aria-labelledby="funciones">
+            <h2 id="funciones">Funciones del sistema</h2>
+            <div class="function-grid">
+            <article class="card">
+                <h3>Registro de reportes</h3>
+                <p>Permite ingresar información de un animal que requiere atención o rescate.</p>
+                <p><a class="btn btn-primary" href="reportar.html">Ir al formulario de reporte</a></p>
+            </article>
+            <article class="card">
+                <h3>Consulta de casos</h3>
+                <p>Presenta una tabla demostrativa con reportes y el estado de cada caso.</p>
+                <p><a class="btn btn-secondary" href="rescates.html">Consultar la lista de rescates</a></p>
+            </article>
+            </div>
+        </section>
+
+        <section class="process-panel" aria-labelledby="proceso">
+            <h2 id="proceso">¿Cómo funciona el prototipo?</h2>
+            <ol>
+                <li>La persona ingresa al formulario de reporte.</li>
+                <li>Completa los datos solicitados y revisa los campos obligatorios.</li>
+                <li>Consulta la página de rescates para observar el formato de los registros.</li>
+            </ol>
+        </section>
+
+        <!-- Biblioteca de componentes: ejemplos reutilizables de las otras páginas. -->
+        <section class="kit-panel" aria-labelledby="ui-kit">
+            <p class="eyebrow">Biblioteca visual · Componentes compartidos</p>
+            <h2 id="ui-kit">Design System</h2>
+            <p>Componentes compartidos por las páginas de inicio, reporte y consulta.</p>
+            <h3>Paleta corporativa</h3>
+            <div class="swatches">
+                <div class="swatch"><span class="sample sample-primary"></span>Primario <small>#176B57</small></div>
+                <div class="swatch"><span class="sample sample-secondary"></span>Secundario <small>#344C66</small></div>
+                <div class="swatch"><span class="sample sample-success"></span>Éxito <small>#237344</small></div>
+                <div class="swatch"><span class="sample sample-error"></span>Error <small>#AD293C</small></div>
+                <div class="swatch"><span class="sample sample-warning"></span>Advertencia <small>#875100</small></div>
+            </div>
+            <h3>Botones y formulario de prueba</h3>
+            <form class="demo-form" action="reportar.html" method="get">
+                <div class="form-grid">
+                    <p><label for="demo-animal">Nombre del animal</label><input class="form-control" id="demo-animal" name="nombre_animal" type="text" placeholder="Ej. Luna" required></p>
+                    <p><label for="demo-urgencia">Urgencia</label><select class="form-control" id="demo-urgencia" name="urgencia" required><option value="" selected disabled>Seleccione una opción</option><option value="alta">Alta</option><option value="media">Media</option><option value="baja">Baja</option></select></p>
+                </div>
+                <div class="actions">
+                    <button class="btn btn-primary" type="submit">Abrir formulario de reporte</button>
+                    <a class="btn btn-secondary" href="rescates.html">Consultar rescates</a>
+                    <button class="btn btn-danger" type="reset">Limpiar campos</button>
+                </div>
+                <p class="muted">Demostración local: no guarda datos ni registra casos; los valores no se transfieren a los campos del reporte.</p>
+            </form>
+            <h3>Tarjetas y etiquetas de urgencia</h3>
+            <p>Registros demostrativos del listado original.</p>
+            <div class="card-grid">
+                <article class="card animal-card"><p class="eyebrow">RES-001 · Perro</p><h3>Luna</h3><p>Portoviejo · 12/11/2026</p><span class="badge badge-high">Alta</span><p class="muted">Estado: Pendiente</p></article>
+                <article class="card animal-card"><p class="eyebrow">RES-002 · Gato</p><h3>Michi</h3><p>Manta · 13/11/2026</p><span class="badge badge-medium">Media</span><p class="muted">Estado: En evaluación</p></article>
+                <article class="card animal-card"><p class="eyebrow">RES-003 · Perro</p><h3>Toby</h3><p>Jipijapa · 14/11/2026</p><span class="badge badge-low">Baja</span><p class="muted">Estado: Atendido</p></article>
+            </div>
+        </section>
+
+        <aside aria-labelledby="alcance">
+            <h2 id="alcance">Alcance académico</h2>
+            <p>
+                Esta versión utiliza HTML5 y CSS3 puro. No incorpora frameworks,
+                programación JavaScript ni conexión con una base de datos. Por este motivo,
+                los datos del formulario no se almacenan de manera permanente.
+            </p>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <p>Proyecto académico de rescate animal · HTML5 y CSS3.</p>
+        <p><a href="index.html">Volver al inicio</a></p>
+    </footer>
+</body>
+</html>
